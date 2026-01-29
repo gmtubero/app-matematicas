@@ -1,0 +1,7 @@
+{
+  "name": "MathQuest AI: Aventura Matemática",
+  "description": "Una aplicación divertida y educativa para que los niños practiquen matemáticas con ayuda de IA, medallas y un estudio creativo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
